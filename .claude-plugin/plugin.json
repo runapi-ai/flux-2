@@ -3,8 +3,6 @@
   "version": "0.3.2",
   "description": "RunAPI Flux 2 skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/flux-2/SKILL.md"
-    }
+    "./skills/flux-2"
   ]
 }
